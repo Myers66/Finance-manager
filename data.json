@@ -1,0 +1,16 @@
+{
+    "transactions": [
+        {
+            "amount": 500.0,
+            "description": "на чай",
+            "date": "2026.12.21",
+            "category_id": 1
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "Кредит"
+        }
+    ]
+}
